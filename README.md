@@ -1,0 +1,2 @@
+# Dayrange v0.1
+Upload index.html, manifest.json, sw.js and icon.png to the root of a public GitHub repository. Settings > Pages > Deploy from a branch > main > / (root) > Save. Open the published HTTPS URL in Safari and use Share > Add to Home Screen. Open online once, then test offline. Data is local to the installed web app; export JSON regularly. No external libraries or backend. Import merges entries by date, replacing matching dates. Sleep is assigned to the selected date. Mood ratings are required; sleep and notes optional.
