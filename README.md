@@ -3,7 +3,7 @@ Together these files are used to track your mood.
 
 They do so as-self-reported, and your data is exportable to json or html whenever. You can pull up the deployment page and use your web browser’s cache, or copy all the files and deploy it yourself, or something.
 
-I am (vibe)coding expansions and more granular trend-analysis, but for now:
+I am adding features for trend-analysis, but for now:
 
 - record your daily high and low moods from 1-10.
 - OPTIONAL: record your daily “Most Felt” mood.
