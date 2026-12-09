@@ -1,7 +1,7 @@
-# Dayrange v0.1
-Together these files are used to track your mood. 
+# Dayrange v0.19
+Track your mood, get deep statistical insight. 
 
-They do so as-self-reported, and your data is exportable to json or html whenever. You can pull up the deployment page and use your web browser’s cache, or copy all the files and deploy it yourself, or something.
+Data stored in web cache, exportable to json or html whenever. You can pull up the deployment page and just use it from there, or copy all the files and deploy it yourself, or something.
 
 I am adding features for trend-analysis, but for now:
 
